@@ -1,0 +1,721 @@
+[
+  {
+    "brand": "Lucci Air",
+    "model": "Whitehaven DC",
+    "category": "Ventilador",
+    "origin": "SmartIR",
+    "ref": "https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/fan/1041.json",
+    "slots": [
+      "Apagar",
+      "Velocidad 1",
+      "Velocidad 2",
+      "Velocidad 3",
+      "Velocidad 4",
+      "Velocidad 5",
+      "Velocidad 6",
+      "Ritmo"
+    ],
+    "kind": "profile"
+  },
+  {
+    "brand": "ThreeSixty Fans",
+    "model": "Kira",
+    "category": "Ventilador",
+    "origin": "SmartIR",
+    "ref": "https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/fan/1320.json",
+    "slots": [
+      "Apagar",
+      "Velocidad 1",
+      "Velocidad 2",
+      "Velocidad 3",
+      "Velocidad 4",
+      "Velocidad 5",
+      "Velocidad 6",
+      "Brisa",
+      "Invertir giro",
+      "Temporizador 1 h",
+      "Temporizador 4 h",
+      "Temporizador 8 h"
+    ],
+    "kind": "profile"
+  },
+  {
+    "brand": "Kaze",
+    "model": "Modelo sin especificar",
+    "category": "Ventilador",
+    "origin": "SmartIR",
+    "ref": "https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/fan/1000.json",
+    "slots": [
+      "Apagar",
+      "Velocidad 1",
+      "Velocidad 2",
+      "Velocidad 3",
+      "Velocidad 4",
+      "Velocidad 5",
+      "Velocidad 6",
+      "Inversa 1",
+      "Inversa 2",
+      "Inversa 3",
+      "Inversa 4",
+      "Inversa 5",
+      "Inversa 6"
+    ],
+    "kind": "profile"
+  },
+  {
+    "brand": "Acorn",
+    "model": "Modelo sin especificar",
+    "category": "Ventilador",
+    "origin": "SmartIR",
+    "ref": "https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/fan/1020.json",
+    "slots": [
+      "Apagar",
+      "Baja",
+      "Media",
+      "Alta"
+    ],
+    "kind": "profile"
+  },
+  {
+    "brand": "Taobao",
+    "model": "XH-MD / XH-FS",
+    "category": "Ventilador",
+    "origin": "SmartIR",
+    "ref": "https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/fan/1280.json",
+    "slots": [
+      "Apagar",
+      "Velocidad 1",
+      "Velocidad 2",
+      "Velocidad 3",
+      "Velocidad 4",
+      "Velocidad 5",
+      "Velocidad 6"
+    ],
+    "kind": "profile"
+  },
+  {
+    "brand": "Taobao",
+    "model": "XH-MD / XH-FS",
+    "category": "Iluminación",
+    "origin": "SmartIR",
+    "ref": "https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/light/1100.json",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "profile"
+  },
+  {
+    "brand": "Hunter",
+    "model": "TX36",
+    "category": "Ventilador",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Encendido",
+      "Apagar",
+      "Velocidad +",
+      "Velocidad −",
+      "Luz",
+      "Temporizador"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "CasaFan",
+    "model": "Eco Aviatos RH787T",
+    "category": "Ventilador",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Encendido",
+      "Apagar",
+      "Velocidad +",
+      "Velocidad −",
+      "Luz",
+      "Temporizador"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Falmec",
+    "model": "Levante",
+    "category": "Ventilador",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Encendido",
+      "Apagar",
+      "Velocidad +",
+      "Velocidad −",
+      "Luz",
+      "Temporizador"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Lucci Air",
+    "model": "Airfusion Climate II 50 DC",
+    "category": "Ventilador",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Encendido",
+      "Apagar",
+      "Velocidad +",
+      "Velocidad −",
+      "Luz",
+      "Temporizador"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Faro Barcelona",
+    "model": "DC",
+    "category": "Ventilador",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Encendido",
+      "Apagar",
+      "Velocidad +",
+      "Velocidad −",
+      "Luz",
+      "Temporizador"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Faro Barcelona",
+    "model": "DCII",
+    "category": "Ventilador",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Encendido",
+      "Apagar",
+      "Velocidad +",
+      "Velocidad −",
+      "Luz",
+      "Temporizador"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "RF01",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "AC114",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "AC123",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "AC127",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "AC129",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "ZC11",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC305",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC306",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC307",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC313",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC1602",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC1650",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC1651",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "DC2700",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Ematronic",
+    "model": "AC114",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Ematronic",
+    "model": "AC123",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Ematronic",
+    "model": "RF01",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Louvolite",
+    "model": "R1942",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Motiva",
+    "model": "BY-305",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Confexx",
+    "model": "CNF24-2435",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dolat",
+    "model": "DLM-1",
+    "category": "Persianas y cortinas",
+    "origin": "RFXCOM",
+    "ref": "https://rfxcom.com/en/compatibiliteit",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "A-OK",
+    "model": "AC114-01B",
+    "category": "Persianas y cortinas",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Conrad",
+    "model": "RSL 640579",
+    "category": "Persianas y cortinas",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Dooya",
+    "model": "AC123-16",
+    "category": "Persianas y cortinas",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Zemismart",
+    "model": "AM15",
+    "category": "Persianas y cortinas",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Ematronic",
+    "model": "AC114-01B",
+    "category": "Persianas y cortinas",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Gaposa",
+    "model": "QCT3S",
+    "category": "Persianas y cortinas",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Subir",
+      "Detener",
+      "Bajar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Conrad",
+    "model": "646443 / RSL366R",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Elro",
+    "model": "AB400",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Elro",
+    "model": "Home Comfort AB600",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Nexa",
+    "model": "WST-512",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Maclean Energy",
+    "model": "MCE04",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Proove",
+    "model": "TSP 800",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Steffen",
+    "model": "1204334",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Arlec",
+    "model": "RC10",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Blyss",
+    "model": "DC5-UK-WH",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Cotech",
+    "model": "36-6361",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Cotech",
+    "model": "36-6010",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Gelia",
+    "model": "EMW100T",
+    "category": "Enchufes e interruptores",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Encender",
+      "Apagar"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Elro",
+    "model": "DB270",
+    "category": "Timbre",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Timbre"
+    ],
+    "kind": "reference"
+  },
+  {
+    "brand": "Nexa",
+    "model": "LML-710",
+    "category": "Timbre",
+    "origin": "RFLink",
+    "ref": "https://rflink.nl/devlist.php",
+    "slots": [
+      "Timbre"
+    ],
+    "kind": "reference"
+  }
+]

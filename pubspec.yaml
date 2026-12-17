@@ -1,0 +1,30 @@
+name: remote
+description: "X04G Remote para Android. Controles infrarrojos y RF por red local y puente HTTPS opcional."
+publish_to: 'none'
+version: 0.9.1+10
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - fonts/OFL.txt
+    - catalog/remotes.db
+    - catalog/digest
+    - catalog/notices.md
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: fonts/Manrope.ttf

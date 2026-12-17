@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.db binary
+*.ttf binary
+*.zip binary
+*.jar binary
+*.png binary
+catalog/digest -text

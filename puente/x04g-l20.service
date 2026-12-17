@@ -1,0 +1,24 @@
+[Unit]
+Description=X04G - enlace privado al L20
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -I -B %h/.local/share/x04g-l20/server.py
+WorkingDirectory=%h/.local/share/x04g-l20
+Restart=on-failure
+RestartSec=8
+UMask=0077
+NoNewPrivileges=yes
+LimitNOFILE=128
+MemoryMax=100M
+TasksMax=20
+RestrictAddressFamilies=AF_INET AF_UNIX
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+StandardOutput=null
+
+[Install]
+WantedBy=default.target
